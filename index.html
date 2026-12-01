@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voltix | Electrónica y Tecnología</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#" aria-label="Voltix inicio">
+        <svg class="logo-svg" viewBox="0 0 32 32" aria-hidden="true">
+          <polygon points="16,2 30,10 30,22 16,30 2,22 2,10" fill="none" stroke="currentColor" stroke-width="2"/>
+          <text x="16" y="21" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">V</text>
+        </svg>
+        <span class="logo-text">Voltix</span>
+      </a>
+      <nav class="main-nav">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="search-bar">
+        <input type="search" id="searchInput" placeholder="Buscar productos..." aria-label="Buscar productos" />
+        <select id="categoryFilter" aria-label="Filtrar por categoría">
+          <option value="all">Todas las categorías</option>
+          <option value="smartphones">Smartphones</option>
+          <option value="laptops">Laptops</option>
+          <option value="audio">Audio</option>
+          <option value="wearables">Wearables</option>
+          <option value="accesorios">Accesorios</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Tecnología que impulsa tu día</h1>
+      <p>Descubre los últimos dispositivos, accesorios y gadgets con envío rápido.</p>
+    </section>
+
+    <section id="catalogo" class="catalog">
+      <h2 class="section-title">Catálogo de productos</h2>
+      <div class="product-grid">
+        <article class="product-card" data-sku="ELE-001" data-category="smartphones">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/0f172a/38bdf8?text=Smartphone+X1" alt="Smartphone X1 Pro" />
+          <span class="product-sku">ELE-001</span>
+          <h2 class="product-name">Smartphone X1 Pro 128GB</h2>
+          <span class="product-category">Smartphones</span>
+          <span class="product-price" data-price="499.99">$499.99</span>
+          <span class="product-stock">Disponible (24 unidades)</span>
+          <p class="product-description">Smartphone con pantalla AMOLED de 6.5", cámara triple de 64MP y batería de 5000mAh. Incluye carga rápida 33W.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ELE-002" data-category="laptops">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/0f172a/6366f1?text=Laptop+Air+14" alt="Laptop Air 14" />
+          <span class="product-sku">ELE-002</span>
+          <h2 class="product-name">Laptop Air 14 Pulgadas</h2>
+          <span class="product-category">Laptops</span>
+          <span class="product-price" data-price="899.00">$ 899.00</span>
+          <span class="product-stock">Disponible (12 unidades)</span>
+          <p class="product-description">Laptop ultraligera con procesador de última generación, 16GB RAM y SSD de 512GB. Ideal para trabajo y estudio.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ELE-003" data-category="audio">
+          <div class="product-badge badge-low">Pocas unidades</div>
+          <img class="product-image" src="https://placehold.co/320x220/0f172a/38bdf8?text=Auriculares+BT" alt="Auriculares Bluetooth" />
+          <span class="product-sku">ELE-003</span>
+          <h2 class="product-name">Auriculares Bluetooth Pro ANC</h2>
+          <span class="product-category">Audio</span>
+          <span class="product-price" data-price="79.50">USD 79.5</span>
+          <span class="product-stock">Pocas unidades (4)</span>
+          <p class="product-description">Auriculares inalámbricos con cancelación activa de ruido, 30 horas de batería y micrófono integrado.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ELE-004" data-category="wearables">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/0f172a/6366f1?text=Smartwatch" alt="Smartwatch" />
+          <span class="product-sku">ELE-004</span>
+          <h2 class="product-name">Smartwatch Fit Pro</h2>
+          <span class="product-category">Wearables</span>
+          <span class="product-price" data-price="149.00">$149.00</span>
+          <span class="product-stock">Disponible (18 unidades)</span>
+          <p class="product-description">Reloj inteligente con monitor de ritmo cardíaco, GPS y resistencia al agua IP68. Batería de 7 días.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ELE-005" data-category="tablets">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/0f172a/38bdf8?text=Tablet+10" alt="Tablet 10 pulgadas" />
+          <span class="product-sku">ELE-005</span>
+          <h2 class="product-name">Tablet 10.1" Full HD</h2>
+          <span class="product-category">Tablets</span>
+          <span class="product-price" data-price="329.99">$329.99</span>
+          <span class="product-stock">Disponible (9 unidades)</span>
+          <p class="product-description">Tablet con pantalla Full HD, 64GB de almacenamiento ampliable y soporte para lápiz óptico.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ELE-006" data-category="camaras">
+          <div class="product-badge badge-low">Pocas unidades</div>
+          <img class="product-image" src="https://placehold.co/320x220/0f172a/6366f1?text=Camara+4K" alt="Cámara 4K" />
+          <span class="product-sku">ELE-006</span>
+          <h2 class="product-name">Cámara de Acción 4K Ultra</h2>
+          <span class="product-category">Cámaras</span>
+          <span class="product-price" data-price="599.00">$599.00</span>
+          <span class="product-stock">Pocas unidades (2)</span>
+          <p class="product-description">Cámara deportiva con grabación 4K a 60fps, estabilización electrónica y carcasa sumergible.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ELE-007" data-category="accesorios">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/0f172a/38bdf8?text=Teclado+Mec" alt="Teclado mecánico" />
+          <span class="product-sku">ELE-007</span>
+          <h2 class="product-name">Teclado Mecánico RGB</h2>
+          <span class="product-category">Accesorios</span>
+          <span class="product-price" data-price="89.90">$89.90</span>
+          <span class="product-stock">Disponible (30 unidades)</span>
+          <p class="product-description">Teclado mecánico con switches intercambiables, retroiluminación RGB y conexión USB-C.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ELE-008" data-category="accesorios">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/0f172a/6366f1?text=Mouse+Gaming" alt="Mouse gaming" />
+          <span class="product-sku">ELE-008</span>
+          <h2 class="product-name">Mouse Gaming Inalámbrico</h2>
+          <span class="product-category">Accesorios</span>
+          <span class="product-price" data-price="45.00">$45.00</span>
+          <span class="product-stock">Disponible (40 unidades)</span>
+          <p class="product-description">Mouse ergonómico con sensor de 16000 DPI, 6 botones programables y batería recargable.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ELE-009" data-category="monitores">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/0f172a/38bdf8?text=Monitor+27" alt="Monitor 27 pulgadas" />
+          <span class="product-sku">ELE-009</span>
+          <h2 class="product-name">Monitor 27" QHD 144Hz</h2>
+          <span class="product-category">Monitores</span>
+          <span class="product-price" data-price="279.00">$279.00</span>
+          <span class="product-stock">Disponible (7 unidades)</span>
+          <p class="product-description">Monitor gaming con panel IPS, resolución 2560x1440, 144Hz y soporte ajustable.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ELE-010" data-category="accesorios">
+          <div class="product-badge badge-out">Agotado</div>
+          <img class="product-image" src="https://placehold.co/320x220/0f172a/6366f1?text=Cargador+Rapido" alt="Cargador rápido" />
+          <span class="product-sku">ELE-010</span>
+          <h2 class="product-name">Cargador Rápido 65W GaN</h2>
+          <span class="product-category">Accesorios</span>
+          <span class="product-price" data-price="24.99">$24.99</span>
+          <span class="product-stock">Agotado (0 unidades)</span>
+          <p class="product-description">Cargador compacto con tecnología GaN, 2 puertos USB-C y 1 USB-A. Compatible con laptops y móviles.</p>
+          <button class="btn-add" disabled>Agotado</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacto">
+    <div class="footer-inner">
+      <div>
+        <h3>Voltix</h3>
+        <p>Tecnología y electrónica para todos.</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p>Email: soporte@voltix.example</p>
+        <p>Tel: +591 70000001</p>
+      </div>
+      <div>
+        <p>&copy; 2026 Voltix. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
