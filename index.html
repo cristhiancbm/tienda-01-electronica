@@ -17,8 +17,8 @@
         <span class="logo-text">Voltix</span>
       </a>
       <nav class="main-nav">
+        <a href="#destacados">Destacados</a>
         <a href="#catalogo">Catálogo</a>
-        <a href="#ofertas">Ofertas</a>
         <a href="#contacto">Contacto</a>
       </nav>
       <div class="search-bar">
@@ -29,6 +29,9 @@
           <option value="laptops">Laptops</option>
           <option value="audio">Audio</option>
           <option value="wearables">Wearables</option>
+          <option value="tablets">Tablets</option>
+          <option value="camaras">Cámaras</option>
+          <option value="monitores">Monitores</option>
           <option value="accesorios">Accesorios</option>
         </select>
       </div>
@@ -37,34 +40,85 @@
 
   <main>
     <section class="hero">
-      <h1>Tecnología que impulsa tu día</h1>
-      <p>Descubre los últimos dispositivos, accesorios y gadgets con envío rápido.</p>
+      <div class="hero-copy">
+        <p class="eyebrow">Nueva temporada tech</p>
+        <h1>Tecnología que impulsa tu día</h1>
+        <p>Descubre dispositivos, accesorios y gadgets con precios en bolivianos.</p>
+        <a class="hero-cta" href="#catalogo">Ver catálogo</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">12+</span><span class="stat-label">Productos</span></div>
+        <div class="stat"><span class="stat-num">24h</span><span class="stat-label">Respuesta</span></div>
+        <div class="stat"><span class="stat-num">Bs</span><span class="stat-label">Precios locales</span></div>
+      </div>
+    </section>
+
+    <section id="destacados" class="featured">
+      <div class="section-head">
+        <h2 class="section-title">Destacados</h2>
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="prevBtn" aria-label="Anterior">&#10094;</button>
+          <button class="carousel-btn" id="nextBtn" aria-label="Siguiente">&#10095;</button>
+        </div>
+      </div>
+      <div class="carousel" aria-live="polite">
+        <div class="carousel-track" id="carouselTrack">
+          <article class="product-card carousel-card" data-sku="ELE-011" data-category="laptops">
+            <div class="product-badge badge-stock">En stock</div>
+            <img class="product-image" src="https://placehold.co/640x360/0f172a/38bdf8?text=Laptop+Pro+15" alt="Laptop Pro 15" />
+            <div class="card-body">
+              <span class="product-sku">ELE-011</span>
+              <h2 class="product-name">Laptop Pro 15 Pulgadas</h2>
+              <span class="product-category">Laptops</span>
+              <span class="product-price" data-price="13000">Bs 13.000,00</span>
+              <span class="product-stock">Disponible (8 unidades)</span>
+              <p class="product-description">Laptop de alto rendimiento con 16GB RAM, SSD 512GB y pantalla Full HD para trabajo profesional.</p>
+              <button class="btn-add">Agregar al carrito</button>
+            </div>
+          </article>
+          <article class="product-card carousel-card" data-sku="ELE-012" data-category="laptops">
+            <div class="product-badge badge-stock">En stock</div>
+            <img class="product-image" src="https://placehold.co/640x360/0f172a/6366f1?text=Laptop+Ultra+15" alt="Laptop Ultra 15" />
+            <div class="card-body">
+              <span class="product-sku">ELE-012</span>
+              <h2 class="product-name">Laptop Ultra 15 Pulgadas</h2>
+              <span class="product-category">Laptops</span>
+              <span class="product-price" data-price="18000">Bs 18.000,00</span>
+              <span class="product-stock">Disponible (5 unidades)</span>
+              <p class="product-description">Versión premium con 32GB RAM, SSD 1TB, pantalla IPS y mejor tarjeta gráfica para tareas exigentes.</p>
+              <button class="btn-add">Agregar al carrito</button>
+            </div>
+          </article>
+          <article class="product-card carousel-card" data-sku="ELE-001" data-category="smartphones">
+            <div class="product-badge badge-stock">En stock</div>
+            <img class="product-image" src="https://placehold.co/640x360/0f172a/38bdf8?text=Smartphone+X1" alt="Smartphone X1 Pro" />
+            <div class="card-body">
+              <span class="product-sku">ELE-001</span>
+              <h2 class="product-name">Smartphone X1 Pro 128GB</h2>
+              <span class="product-category">Smartphones</span>
+              <span class="product-price" data-price="3499">Bs 3.499,00</span>
+              <span class="product-stock">Disponible (24 unidades)</span>
+              <p class="product-description">Smartphone con pantalla AMOLED de 6.5", cámara triple de 64MP y batería de 5000mAh.</p>
+              <button class="btn-add">Agregar al carrito</button>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="carousel-dots" id="carouselDots" aria-label="Paginación del carrusel"></div>
     </section>
 
     <section id="catalogo" class="catalog">
       <h2 class="section-title">Catálogo de productos</h2>
       <div class="product-grid">
-        <article class="product-card" data-sku="ELE-001" data-category="smartphones">
-          <div class="product-badge badge-stock">En stock</div>
-          <img class="product-image" src="https://placehold.co/320x220/0f172a/38bdf8?text=Smartphone+X1" alt="Smartphone X1 Pro" />
-          <span class="product-sku">ELE-001</span>
-          <h2 class="product-name">Smartphone X1 Pro 128GB</h2>
-          <span class="product-category">Smartphones</span>
-          <span class="product-price" data-price="499.99">$499.99</span>
-          <span class="product-stock">Disponible (24 unidades)</span>
-          <p class="product-description">Smartphone con pantalla AMOLED de 6.5", cámara triple de 64MP y batería de 5000mAh. Incluye carga rápida 33W.</p>
-          <button class="btn-add">Agregar al carrito</button>
-        </article>
-
         <article class="product-card" data-sku="ELE-002" data-category="laptops">
           <div class="product-badge badge-stock">En stock</div>
           <img class="product-image" src="https://placehold.co/320x220/0f172a/6366f1?text=Laptop+Air+14" alt="Laptop Air 14" />
           <span class="product-sku">ELE-002</span>
           <h2 class="product-name">Laptop Air 14 Pulgadas</h2>
           <span class="product-category">Laptops</span>
-          <span class="product-price" data-price="899.00">$ 899.00</span>
+          <span class="product-price" data-price="9500">Bs 9.500,00</span>
           <span class="product-stock">Disponible (12 unidades)</span>
-          <p class="product-description">Laptop ultraligera con procesador de última generación, 16GB RAM y SSD de 512GB. Ideal para trabajo y estudio.</p>
+          <p class="product-description">Laptop ultraligera con procesador de última generación, 16GB RAM y SSD de 512GB.</p>
           <button class="btn-add">Agregar al carrito</button>
         </article>
 
@@ -74,9 +128,9 @@
           <span class="product-sku">ELE-003</span>
           <h2 class="product-name">Auriculares Bluetooth Pro ANC</h2>
           <span class="product-category">Audio</span>
-          <span class="product-price" data-price="79.50">USD 79.5</span>
+          <span class="product-price" data-price="550">Bs 550,00</span>
           <span class="product-stock">Pocas unidades (4)</span>
-          <p class="product-description">Auriculares inalámbricos con cancelación activa de ruido, 30 horas de batería y micrófono integrado.</p>
+          <p class="product-description">Auriculares inalámbricos con cancelación activa de ruido, 30 horas de batería.</p>
           <button class="btn-add">Agregar al carrito</button>
         </article>
 
@@ -86,9 +140,9 @@
           <span class="product-sku">ELE-004</span>
           <h2 class="product-name">Smartwatch Fit Pro</h2>
           <span class="product-category">Wearables</span>
-          <span class="product-price" data-price="149.00">$149.00</span>
+          <span class="product-price" data-price="1050">Bs 1.050,00</span>
           <span class="product-stock">Disponible (18 unidades)</span>
-          <p class="product-description">Reloj inteligente con monitor de ritmo cardíaco, GPS y resistencia al agua IP68. Batería de 7 días.</p>
+          <p class="product-description">Reloj inteligente con monitor de ritmo cardíaco, GPS y resistencia al agua IP68.</p>
           <button class="btn-add">Agregar al carrito</button>
         </article>
 
@@ -98,7 +152,7 @@
           <span class="product-sku">ELE-005</span>
           <h2 class="product-name">Tablet 10.1" Full HD</h2>
           <span class="product-category">Tablets</span>
-          <span class="product-price" data-price="329.99">$329.99</span>
+          <span class="product-price" data-price="2300">Bs 2.300,00</span>
           <span class="product-stock">Disponible (9 unidades)</span>
           <p class="product-description">Tablet con pantalla Full HD, 64GB de almacenamiento ampliable y soporte para lápiz óptico.</p>
           <button class="btn-add">Agregar al carrito</button>
@@ -110,7 +164,7 @@
           <span class="product-sku">ELE-006</span>
           <h2 class="product-name">Cámara de Acción 4K Ultra</h2>
           <span class="product-category">Cámaras</span>
-          <span class="product-price" data-price="599.00">$599.00</span>
+          <span class="product-price" data-price="4200">Bs 4.200,00</span>
           <span class="product-stock">Pocas unidades (2)</span>
           <p class="product-description">Cámara deportiva con grabación 4K a 60fps, estabilización electrónica y carcasa sumergible.</p>
           <button class="btn-add">Agregar al carrito</button>
@@ -122,7 +176,7 @@
           <span class="product-sku">ELE-007</span>
           <h2 class="product-name">Teclado Mecánico RGB</h2>
           <span class="product-category">Accesorios</span>
-          <span class="product-price" data-price="89.90">$89.90</span>
+          <span class="product-price" data-price="620">Bs 620,00</span>
           <span class="product-stock">Disponible (30 unidades)</span>
           <p class="product-description">Teclado mecánico con switches intercambiables, retroiluminación RGB y conexión USB-C.</p>
           <button class="btn-add">Agregar al carrito</button>
@@ -134,7 +188,7 @@
           <span class="product-sku">ELE-008</span>
           <h2 class="product-name">Mouse Gaming Inalámbrico</h2>
           <span class="product-category">Accesorios</span>
-          <span class="product-price" data-price="45.00">$45.00</span>
+          <span class="product-price" data-price="320">Bs 320,00</span>
           <span class="product-stock">Disponible (40 unidades)</span>
           <p class="product-description">Mouse ergonómico con sensor de 16000 DPI, 6 botones programables y batería recargable.</p>
           <button class="btn-add">Agregar al carrito</button>
@@ -146,9 +200,21 @@
           <span class="product-sku">ELE-009</span>
           <h2 class="product-name">Monitor 27" QHD 144Hz</h2>
           <span class="product-category">Monitores</span>
-          <span class="product-price" data-price="279.00">$279.00</span>
+          <span class="product-price" data-price="1950">Bs 1.950,00</span>
           <span class="product-stock">Disponible (7 unidades)</span>
           <p class="product-description">Monitor gaming con panel IPS, resolución 2560x1440, 144Hz y soporte ajustable.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="ELE-013" data-category="smartphones">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/0f172a/6366f1?text=Smartphone+X1+Lite" alt="Smartphone X1 Lite" />
+          <span class="product-sku">ELE-013</span>
+          <h2 class="product-name">Smartphone X1 Lite 64GB</h2>
+          <span class="product-category">Smartphones</span>
+          <span class="product-price" data-price="2499">Bs 2.499,00</span>
+          <span class="product-stock">Disponible (20 unidades)</span>
+          <p class="product-description">Versión compacta con pantalla HD+, 64GB y batería de larga duración. Ideal para uso diario.</p>
           <button class="btn-add">Agregar al carrito</button>
         </article>
 
@@ -158,9 +224,9 @@
           <span class="product-sku">ELE-010</span>
           <h2 class="product-name">Cargador Rápido 65W GaN</h2>
           <span class="product-category">Accesorios</span>
-          <span class="product-price" data-price="24.99">$24.99</span>
+          <span class="product-price" data-price="175">Bs 175,00</span>
           <span class="product-stock">Agotado (0 unidades)</span>
-          <p class="product-description">Cargador compacto con tecnología GaN, 2 puertos USB-C y 1 USB-A. Compatible con laptops y móviles.</p>
+          <p class="product-description">Cargador compacto con tecnología GaN, 2 puertos USB-C y 1 USB-A.</p>
           <button class="btn-add" disabled>Agotado</button>
         </article>
       </div>
